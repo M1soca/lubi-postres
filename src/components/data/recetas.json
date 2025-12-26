@@ -1,0 +1,407 @@
+[
+    {
+        "id": "pie-de-manzana",
+        "titulo": "Pie de Manzana",
+        "meta": { "porciones": "8–10", "tiempo": "1 h 15 min aprox.", "dificultad": "Media" },
+        "ingredientes": [
+        {
+            "titulo": "Para la masa",
+            "items": [
+            "2 tazas de harina preparada",
+            "1/4 de mantequilla",
+            "1 huevo",
+            "Agua, cantidad necesaria (poco a poco)"
+            ]
+        },
+        {
+            "titulo": "Para el relleno",
+            "items": [
+            "1.5 kg de manzana Israel",
+            "1/2 kg de azúcar",
+            "1 cucharada de canela molida",
+            "Un poco de vainilla",
+            "2 cucharadas de mantequilla",
+            "2 cucharadas de harina disueltas en un poco de agua"
+            ]
+        }
+        ],
+        "preparacion": [
+        "Separar 2 cucharadas de harina y reservar.",
+        "Mezclar el resto de harina con la mantequilla hasta lograr una textura arenosa.",
+        "Agregar el huevo y mezclar; si está seco, añadir agua poco a poco hasta formar una masa que no se pegue.",
+        "Formar una bola, colocar en bolsa y refrigerar.",
+        "Pelar y picar las manzanas. Cocinarlas con mantequilla, azúcar, canela y vainilla hasta que estén suaves.",
+        "Agregar la harina disuelta y mover hasta que espese ligeramente.",
+        "Estirar la masa, colocar en el molde y añadir el relleno."
+        ],
+        "horneado": { "temperatura": "180°C", "tiempo": "40–45 min", "nota": "Hasta que se vea dorado." }
+    },
+    {
+        "id": "torta-de-vainilla",
+        "titulo": "Torta de Vainilla (½)",
+        "meta": { "porciones": "8–10", "tiempo": "1 h aprox.", "dificultad": "Fácil" },
+        "ingredientes": [
+        {
+            "titulo": "Ingredientes",
+            "items": [
+            "2 ½ tazas de harina preparada",
+            "1/4 de mantequilla (a temperatura ambiente)",
+            "1 ½ tazas de azúcar",
+            "3 huevos",
+            "1 cucharada de polvo de hornear",
+            "1 ½ tazas de leche (puede variar según tu costumbre)",
+            "Unas gotas de vainilla"
+            ]
+        }
+        ],
+        "preparacion": [
+        "Batir mantequilla con azúcar hasta que esté cremoso.",
+        "Agregar los huevos uno por uno, batiendo bien después de cada uno, hasta que el azúcar ya no se sienta.",
+        "Agregar harina y leche alternando: harina → leche → harina → leche hasta terminar.",
+        "Incorporar polvo de hornear y vainilla, mezclar hasta integrar.",
+        "Emmantequillar el molde y verter la mezcla."
+        ],
+        "horneado": {
+        "temperatura": "180°C",
+        "tiempo": "Hasta 1 hora (aprox.)",
+        "nota": "Probar con palillo/brocheta: si sale limpio, está listo."
+        }
+    },
+    {
+        "id": "crema-volteada",
+        "titulo": "Crema Volteada",
+        "meta": { "porciones": "8–10", "tiempo": "1 h + reposo", "dificultad": "Media" },
+        "ingredientes": [
+        {
+            "titulo": "Para el caramelo",
+            "items": ["1 taza de azúcar rubia"]
+        },
+        {
+            "titulo": "Para la crema",
+            "items": [
+            "1 lata de leche condensada",
+            "1 lata de leche evaporada",
+            "1 taza de agua (misma medida de la lata)",
+            "12 huevos",
+            "Un poco de vainilla",
+            "Coco rallado (opcional)"
+            ]
+        }
+        ],
+        "preparacion": [
+        "Hacer el caramelo con el azúcar rubia y cubrir el fondo del molde. Dejar reposar.",
+        "Mezclar leche condensada, leche evaporada y el agua.",
+        "Batir los huevos ligeramente y colarlos.",
+        "Unir leches + huevos colados + vainilla (y coco si deseas). Mezclar sin batir en exceso.",
+        "Verter en el molde caramelizado."
+        ],
+        "coccion": {
+        "metodo": "Baño María",
+        "temperatura": "180°C",
+        "tiempo": "1 hora (aprox.)",
+        "nota": "Revisar con brocheta: debe salir limpia."
+        },
+        "reposo": [
+        "Dejar enfriar.",
+        "Refrigerar.",
+        "Desmoldar al día siguiente."
+        ]
+    },
+    {
+        "id": "budin-de-pan",
+        "titulo": "Budín de Pan",
+        "meta": {
+            "porciones": "10–12",
+            "tiempo": "2 h + reposo",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Ingredientes",
+            "items": [
+                "30 panes",
+                "2 tarros de leche",
+                "3/4 de taza de azúcar",
+                "2 anís",
+                "Pasas (equivalente a S/ 1)",
+                "1/8 de mantequilla derretida",
+                "1 copa de pisco o cañazo",
+                "Ralladura de 1 limón",
+                "Un poco de vainilla",
+                "2 huevos"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Remojar el pan con la leche (mejor si está caliente) hasta que esté bien suave.",
+            "Deshacer el pan con la mano hasta obtener una masa de textura media.",
+            "Agregar huevos, azúcar, anís, pasas, mantequilla, pisco, ralladura de limón y vainilla.",
+            "Mezclar todo muy bien hasta integrar.",
+            "Preparar un caramelo con 1 taza de azúcar y verterlo en el molde.",
+            "Dejar enfriar el caramelo y untar ligeramente con mantequilla.",
+            "Verter la mezcla en el molde caramelizado."
+        ],
+        "coccion": {
+            "metodo": "Baño María",
+            "temperatura": "180°C",
+            "tiempo": "Mínimo 2 horas",
+            "nota": "No desmoldar caliente. Dejar reposar bastante tiempo."
+        }
+    },
+    {
+        "id": "humitas",
+        "titulo": "Humitas",
+        "meta": {
+            "porciones": "12 humitas",
+            "tiempo": "45 min + enfriado",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Ingredientes",
+            "items": [
+                "1 kg de maíz molido",
+                "Pancas de maíz (cantidad necesaria)",
+                "2 huevos",
+                "1 taza de leche",
+                "1/8 de queso molido",
+                "2 cucharadas de sal",
+                "1 cucharada de azúcar",
+                "1/4 de taza de aceite",
+                "2 cucharadas de mantequilla",
+                "3 cucharadas de ajo molido",
+                "1 cucharada de sibarita",
+                "1 cucharada de pimienta",
+                "Relleno al gusto (queso, pasas u otro)"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Colocar el maíz molido en un bowl.",
+            "Agregar huevos, leche, queso, sal y azúcar.",
+            "Preparar el aderezo con aceite, mantequilla, ajo, sibarita y pimienta.",
+            "Incorporar el aderezo caliente a la masa.",
+            "Mezclar bien y rectificar la sal.",
+            "Colocar masa sobre la panca, añadir relleno y envolver.",
+            "Amarrar bien las humitas."
+        ],
+        "coccion": {
+            "metodo": "Hervido",
+            "temperatura": "Agua hirviendo",
+            "tiempo": "45 minutos",
+            "nota": "Agregar un poco de sal al agua y dejar enfriar antes de servir."
+        }
+        },
+    {
+        "id": "pie-de-limon",
+        "titulo": "Pie de Limón",
+        "meta": {
+            "porciones": "8–10",
+            "tiempo": "45–50 min + refrigeración",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Base (masa)",
+            "items": [
+                "1 ½ tazas de harina",
+                "200 g de mantequilla",
+                "1 huevo",
+                "Agua, cantidad necesaria"
+            ]
+            },
+            {
+            "titulo": "Relleno",
+            "items": [
+                "2 tarros de leche condensada",
+                "Jugo de 8 limones",
+                "8 yemas de huevo",
+                "Un poco de vainilla"
+            ]
+            },
+            {
+            "titulo": "Merengue",
+            "items": [
+                "8 claras de huevo",
+                "Hasta 8 cucharadas de azúcar"
+            ]
+            },
+            {
+            "titulo": "Opción base de galleta",
+            "items": [
+                "1 paquete grande de galleta Field",
+                "Mantequilla derretida (cantidad necesaria)"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Mezclar harina con mantequilla hasta textura arenosa.",
+            "Agregar el huevo y agua poco a poco hasta formar una masa compacta.",
+            "Refrigerar la masa por 30 minutos.",
+            "Estirar la masa y colocarla en el molde engrasado.",
+            "Prehornear la base por 10 minutos a 180°C.",
+            "Mezclar leche condensada, jugo de limón, yemas y vainilla.",
+            "Verter el relleno sobre la base y hornear 10 minutos más.",
+            "Batir claras con azúcar hasta punto de nieve.",
+            "Cubrir con merengue y hornear 10 minutos hasta dorar."
+        ]
+    },
+    {
+        "id": "lasana",
+        "titulo": "Lasaña (con wantán)",
+        "meta": {
+            "porciones": "8–10",
+            "tiempo": "1 h 30 min aprox.",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Para el armado",
+            "items": [
+                "1 paquete de wantán",
+                "2 quesos mozzarella rallados",
+                "100 g de queso parmesano",
+                "1/8 de mantequilla (para engrasar y salsas)"
+            ]
+            },
+            {
+            "titulo": "Para el relleno",
+            "items": [
+                "1/2 kg de carne molida"
+            ]
+            },
+            {
+            "titulo": "Salsa de tomate (tuco)",
+            "items": [
+                "2 cebollas grandes",
+                "5 tomates",
+                "3 ramas de apio",
+                "3 dientes de ajo grandes",
+                "1 zanahoria",
+                "Hojas de albahaca",
+                "Hojas de laurel",
+                "Hongo (opcional)",
+                "Sal, pimienta y ajinomoto al gusto",
+                "3/4 de taza de agua"
+            ]
+            },
+            {
+            "titulo": "Salsa blanca",
+            "items": [
+                "4 cucharadas de harina",
+                "1 tarro de leche",
+                "1 tarro de leche evaporada",
+                "1 tarro de crema de leche (usar aprox. la mitad)",
+                "Nuez moscada rallada (un poco)"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Cocinar cebolla, tomate, ajo, apio, albahaca y laurel con sal, pimienta y ajinomoto por 30–40 minutos.",
+            "Retirar las hojas de laurel y licuar todo hasta obtener una salsa de tomate.",
+            "Freír la carne molida con sal y agregar la salsa de tomate.",
+            "Cocinar hasta que burbujee, apagar y dejar reposar.",
+            "Derretir mantequilla, agregar harina y mover.",
+            "Añadir la leche rápidamente para evitar grumos y luego parte de la crema de leche.",
+            "Cocinar hasta obtener una salsa espesa tipo mazamorra y agregar nuez moscada.",
+            "Engrasar el molde con mantequilla.",
+            "Pasar las láminas de wantán por agua caliente y luego por agua fría.",
+            "Armar capas: wantán, salsa blanca, carne con tuco y mozzarella rallada.",
+            "Repetir el proceso y terminar con queso parmesano encima."
+        ],
+        "horneado": {
+            "temperatura": "Horno medio",
+            "tiempo": "45–50 minutos",
+            "nota": "Insertar un palito; si sale medio seco, la lasaña está lista."
+        }
+        },
+    {
+        "id": "budin-de-galletas",
+        "titulo": "Budín de Galletas",
+        "meta": {
+            "porciones": "8–10",
+            "tiempo": "50 min + reposo",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Ingredientes",
+            "items": [
+                "1 paquete grande de galleta Field sabor vainilla",
+                "2 tarros de leche",
+                "8 huevos",
+                "1 ½ tazas de azúcar (rubia o blanca)",
+                "Un poco de vainilla"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Preparar un caramelo con azúcar y verterlo en el molde.",
+            "Colocar en la licuadora las galletas, la leche, los huevos, el azúcar y la vainilla.",
+            "Licuar hasta obtener una mezcla homogénea.",
+            "Verter la mezcla en el molde caramelizado.",
+            "Cocinar en baño María."
+        ],
+        "coccion": {
+            "metodo": "Baño María",
+            "temperatura": "180°C",
+            "tiempo": "45–50 minutos",
+            "nota": "Dejar enfriar y desmoldar después de 3–4 horas."
+        }
+    },
+    {
+        "id": "pastel-de-pollo",
+        "titulo": "Pastel de Pollo",
+        "meta": {
+            "porciones": "8–10",
+            "tiempo": "1 h 30 min aprox.",
+            "dificultad": "Media"
+        },
+        "ingredientes": [
+            {
+            "titulo": "Para la masa",
+            "items": [
+                "1/2 paquete de harina",
+                "1/4 de mantequilla",
+                "1 huevo",
+                "Agua helada, cantidad necesaria",
+                "Un poco de sal"
+            ]
+            },
+            {
+            "titulo": "Para el relleno",
+            "items": [
+                "1/2 pechuga de pollo",
+                "6 huevos (3 sancochados y 3 crudos)",
+                "Pasas (equivalente a S/ 1)",
+                "1 tarro de leche evaporada",
+                "1 sobre de queso parmesano",
+                "2 cebollas grandes",
+                "6 cucharadas de harina",
+                "Caldo del pollo (cantidad necesaria)",
+                "Pimienta y ajinomoto al gusto"
+            ]
+            }
+        ],
+        "preparacion": [
+            "Sancochar la pechuga de pollo con sal, deshilachar y reservar el caldo.",
+            "Sancochar 3 huevos, dejar enfriar y picar.",
+            "Mezclar harina con mantequilla hasta textura arenosa, agregar huevo y agua helada poco a poco.",
+            "Refrigerar la masa por 30 minutos.",
+            "Dorar la cebolla picada con mantequilla, pimienta y ajinomoto.",
+            "Agregar harina y luego la leche evaporada.",
+            "Añadir caldo si está muy espeso.",
+            "Incorporar el pollo, pasas y queso parmesano.",
+            "Estirar la mitad de la masa, colocar el relleno y los huevos duros.",
+            "Cubrir con el resto de la masa, sellar bordes y pintar con yema."
+        ],
+        "horneado": {
+            "temperatura": "180°C",
+            "tiempo": "Hasta que esté bien dorado",
+            "nota": "Dejar enfriar antes de desmoldar y cortar."
+        }
+        }
+
+
+
+]
